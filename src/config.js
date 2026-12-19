@@ -20,7 +20,7 @@ export const EVENTS = {
     dateLabel: '21 January 2027',
     hijri: '12 Shaban 1448 Hijri',
     time: 'After Namaz-e-Maghrib',
-    countdownTarget: '2027-01-21T00:00:00+05:30',
+    countdownTarget: '2027-01-21T20:00:00+05:30',
     countdownEnd: '2027-01-22T00:00:00+05:30',
     venue: 'Moon Light Marriage Hall',
     addressLines: ['Plot No. 58, Opp. Deonar Police Station,', 'Gautam Nagar, Govandi (West),', 'Mumbai – 400043.'],
