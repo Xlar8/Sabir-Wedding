@@ -7,9 +7,8 @@ One site, two invitations:
 - No/unknown parameter: a neutral landing page (no event details).
 
 ## Edit content
-Everything is in `src/config.js`: events, dates, venues, map links, family names, phone numbers, music file, gallery.
+Everything is in `src/config.js`: events, dates, venues, map links, family names, phone numbers, music file.
 - Music: `public/audio/WI audio.mp3` (loops; starts when the guest taps "Open Invitation"; a mute button appears top-right).
-- Real photos for the gallery: put files in `public/images/` and add `image: 'images/name.jpg'` to a gallery item.
 
 ## Run / deploy
     npm install

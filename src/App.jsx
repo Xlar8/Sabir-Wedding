@@ -6,7 +6,6 @@ import Hero from './components/Hero.jsx'
 import Countdown from './components/Countdown.jsx'
 import EventCard from './components/EventCard.jsx'
 import Family from './components/Family.jsx'
-import Gallery from './components/Gallery.jsx'
 import Contact from './components/Contact.jsx'
 import Closing from './components/Closing.jsx'
 import MusicToggle from './components/MusicToggle.jsx'
@@ -89,7 +88,6 @@ export default function App() {
         </section>
 
         <Family />
-        <Gallery />
         <Contact />
         <Closing shareUrl={shareUrl} shareText={event.shareText} />
       </main>

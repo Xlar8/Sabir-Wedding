@@ -47,7 +47,7 @@ export const EVENTS = {
 
 export const FAMILY = {
   blessingsOf: ['Mohammed Ahmed Khan', 'Sahir Sayyed'],
-  invitedBy: ['Inayat Khan', 'Dastagir Khan', 'Sameer Khan', 'Shaikh Mohd. Aslam', 'Bilal Shaikh', 'Hassan Nadaf', 'Relatives & Friends'],
+  invitedBy: ['Inayat Khan', 'Dastagir Khan', 'Sameer Khan', 'Shaikh Mohd. Aslam', 'Bilal Shaikh', 'Hassan Ladaf', 'Relatives & Friends'],
 }
 
 export const CONTACTS = [
@@ -55,14 +55,3 @@ export const CONTACTS = [
   { name: 'Sameer Khan', display: '96194 72601', tel: '+919619472601' },
 ]
 
-/* Gallery: each tile is an illustrated scene by default.
-   To use a real photograph instead, add  image: 'images/your-photo.jpg'
-   (put the file in /public/images/). */
-export const GALLERY = [
-  { kind: 'arch', caption: 'Mughal arches' },
-  { kind: 'geometry', caption: 'Islamic geometry' },
-  { kind: 'lanterns', caption: 'Lantern light' },
-  { kind: 'door', caption: 'Carved doors' },
-  { kind: 'floral', caption: 'Floral details' },
-  { kind: 'courtyard', caption: 'Courtyard colonnade' },
-]
