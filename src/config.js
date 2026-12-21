@@ -30,10 +30,10 @@ export const EVENTS = {
   },
   walima: {
     key: 'walima',
-    show: ['walima'],
+    show: ['nikah', 'walima'],
     title: 'Walima',
     arabic: 'الوليمة',
-    intro: 'Together with our families, we request the honour of your presence at the Walima celebration of',
+    intro: 'Together with our families, we request the honour of your presence at the Nikah and Walima celebrations of',
     weekday: 'Friday',
     dateLabel: '22 January 2027',
     hijri: '13 Shaban 1448 Hijri',
@@ -43,7 +43,7 @@ export const EVENTS = {
     venue: 'Jogle Marriage Hall',
     addressLines: ['Plot No. 54, Near Deonar Police Station,', 'Govandi, Mumbai – 400043.'],
     mapsUrl: 'https://share.google/7RGHtGLakFfbSdOVn',
-    shareText: 'You are warmly invited to the Walima of Sabir Khan & Tayyaba.',
+    shareText: 'You are warmly invited to the Nikah and Walima of Sabir Khan & Tayyaba.',
   },
 }
 
