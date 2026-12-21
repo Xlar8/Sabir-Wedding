@@ -37,7 +37,7 @@ export const EVENTS = {
     weekday: 'Friday',
     dateLabel: '22 January 2027',
     hijri: '13 Shaban 1448 Hijri',
-    time: null, // timing not confirmed – intentionally not shown
+    time: 'After Namaz-e-Maghrib',
     countdownTarget: '2027-01-22T20:00:00+05:30',
     countdownEnd: '2027-01-23T00:00:00+05:30',
     venue: 'Jogle Marriage Hall',
