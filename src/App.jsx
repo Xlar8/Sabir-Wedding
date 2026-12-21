@@ -82,8 +82,10 @@ export default function App() {
             </Reveal>
           </div>
 
-          <div className="mt-20">
-            <EventCard event={event} />
+          <div className="mt-20 space-y-16 sm:space-y-20">
+            {event.show.map((k) => (
+              <EventCard key={k} event={EVENTS[k]} />
+            ))}
           </div>
         </section>
 

@@ -13,9 +13,10 @@ export const MUSIC = { src: 'audio/WI%20audio.mp3', volume: 0.55 }
 export const EVENTS = {
   nikah: {
     key: 'nikah',
+    show: ['nikah', 'walima'], // events displayed in this invitation
     title: 'Nikah',
     arabic: 'النكاح',
-    intro: 'Together with our families, we request the honour of your presence at the Nikah ceremony of',
+    intro: 'Together with our families, we request the honour of your presence at the Nikah and Walima celebrations of',
     weekday: 'Thursday',
     dateLabel: '21 January 2027',
     hijri: '12 Shaban 1448 Hijri',
@@ -25,10 +26,11 @@ export const EVENTS = {
     venue: 'Moon Light Marriage Hall',
     addressLines: ['Plot No. 58, Opp. Deonar Police Station,', 'Gautam Nagar, Govandi (West),', 'Mumbai – 400043.'],
     mapsUrl: 'https://share.google/RlrV8OMr6qHuDtWuw',
-    shareText: 'You are warmly invited to the Nikah of Sabir Khan & Tayyaba.',
+    shareText: 'You are warmly invited to the Nikah and Walima of Sabir Khan & Tayyaba.',
   },
   walima: {
     key: 'walima',
+    show: ['walima'],
     title: 'Walima',
     arabic: 'الوليمة',
     intro: 'Together with our families, we request the honour of your presence at the Walima celebration of',
